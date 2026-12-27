@@ -22,6 +22,12 @@ I'm a full stack developer and team lead from Karachi, Pakistan. I build for the
 
 <img src="assets/skills-also.svg" alt="Flutter, Dart, C#, .NET, Angular, Vue, Python, FastAPI, MongoDB, Express, Azure, NGINX">
 
+## 🤖 Building with AI
+
+I use AI coding tools to plan, write and test software faster, and I stay responsible for the final code.
+
+`Claude Code` `Claude` `GitHub Copilot` `OpenCode`
+
 ## 🚀 Projects
 
 <table>
