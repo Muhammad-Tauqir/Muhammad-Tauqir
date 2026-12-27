@@ -1,0 +1,10 @@
+# My journey. One step per line:  date | title | small text
+# Edit this file on GitHub and save. The picture updates by itself in about a minute.
+# Keep titles under 38 letters and small text under 48. The last line gets the glowing dot.
+
+Nov 2023 | Started as a full stack developer | Laravel, MySQL and admin panels
+Oct 2024 | Became team lead | Planning work, reviewing code, helping the team
+2025 | Started BS Computer Science | Studying alongside full-time work
+2026 | Completed my Aptech diploma | Advanced Diploma in Software Engineering
+Dec 2026 | Led a hackathon team of 6 | Built SafeGate AI in 3 days
+Now | Building for web and mobile | Always learning something new
